@@ -12,10 +12,14 @@
     margin: 0.8rem;
     align-content: end;
 }
+.menu_img {
+    width: 6rem;
+}
 body {
     font-family: 'Courier New', Courier, monospace;
     color: #442d1c;
     background-color: #FDF8EC;
+    padding: 0.25rem;
 }
 a.active {
     background-color: #F5E2CE;
@@ -37,7 +41,7 @@ footer {
 footer div {
     display: flex;
     flex-direction: column;
-    margin: -0.25rem;
+    margin: 0.25rem;
     padding: 0.25rem;
 }
 footer ul {
@@ -52,7 +56,7 @@ footer ul {
     justify-content: space-between;
 }
 .img {
-    width: 18rem;
+    width: 100%;
 }
 .parent_title {
     display: flex;
@@ -63,8 +67,9 @@ footer ul {
 .child_title {
     display: flex;
     flex-wrap: wrap;
-    flex-direction: row;
-    flex: 1 1 20rem; /* Блок будет сжиматься и растягиваться, но не станет уже 300px */
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
     max-width: 40rem;
     border: 2px solid #C03A22;
     padding: 2rem;
@@ -74,7 +79,10 @@ footer ul {
     flex-wrap: wrap;
     flex-direction: row;
     flex: 1 1 20rem;
-    max-width: 24rem;
+    max-width: 40rem;
+}
+.child_img_catalogue {
+    max-width: 20rem;
 }
 .parent_nav {
     display: flex;
@@ -86,7 +94,6 @@ footer ul {
     display: flex;
     flex-wrap: wrap;
     flex-direction: column;
-    flex: 1 1 20rem; /* Блок будет сжиматься и растягиваться, но не станет уже 300px */
     max-width: 40rem;
 }
 .up_down {
@@ -96,21 +103,30 @@ footer ul {
     flex: 1 1 20rem;
     max-width: 2rem;
 }
+.up_down_img {
+    width: 1.5rem;
+}
 .parent_text {
     display: flex;
     flex-wrap: wrap;
     flex-direction: row;
-    justify-content: space-around;
+    justify-content: space-between;
 }
 .child_text {
     display: flex;
     flex-wrap: wrap;
     flex-direction: row;
-    flex: 1 1 20rem; /* Блок будет сжиматься и растягиваться, но не станет уже 300px */
     max-width: 40rem;
+    align-items: center;
 }
-.parent_text h2 {
-    padding: 2.5rem;
+.parent_text h2, h3 {
+    padding: 0.1rem 0.7rem;
+}
+.parent_text_flex_start {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: flex-start;
 }
 .parent_table {
     overflow-x: auto;
@@ -126,15 +142,51 @@ footer ul {
 }
 .table td, th {
     border: 1px solid #9D9167;
+    padding: 0.5rem;
 }
 .table img {
-    width: 90px;
+    width: 6rem;
+}
+.child_text_column {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    max-width: 40rem;
+}
+#node_for_insert {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 3rem;
+}
+#node_for_insert li {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    list-style: none;
+    max-width: 18rem;
+    border: 2px solid #9c6b47;
+    padding: 0.5rem;
+}
+#node_for_insert img {
+    width: 12rem;
+    align-self: center;
+}
+.button {
+    background-color: #E8D1A7;
+    padding: 0.375rem 0.75rem;
+    border-radius: 0.25rem;
 }
 
-
-@media (max-width: 768px) {
+@media (max-width: 960px) {
   .container {
-    flex-direction: column; /* Элементы встают друг под друга */
-    padding: 10px;
+    flex-direction: column; 
+  }
+  .menu li {
+    margin: 0.5rem;
+  }
+  .child_title {
+    padding: 1rem;
   }
 }
