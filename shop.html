@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин</title>
+    <link rel="stylesheet" href="./css/style.css" type="text/css">
+    <!--<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>-->
+</head>
+<body>
+    <div class="container">
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">
+                    <img class="menu_img" src="./img/logo_no_bg.png" alt="Чизкейковая">
+                </a></li>
+                <li><a href="order.html#promo">Спецпредложение</a></li>
+                <li><a href="catalogue.html">Каталог</a></li>
+                <li><a href="order.html">Заказать</a></li>
+                <li><a href="https://ru.wikipedia.org/wiki/Чизкейк?ysclid=muirk3n9ou304835204" target="_blank">Википедия</a></li>
+                <li><a href="shop.html" class="active">Магазин</a></li>
+                <li><a href="programme.html">Программа</a></li>
+            </ul>  
+        </nav>
+<!--title-->
+        <div class="parent_title">
+            <div class="child_title">
+                <h1>Магазин</h1>
+            </div>
+        </div>
+<!--navigation-->
+        <div class="parent_nav">
+            <div class="up_down">
+                <a id="up" href="shop.html#down"><img class="up_down_img" src="./img/down.png" alt="Вниз"></a>
+            </div>
+            <nav class="child_nav">
+                <h2>Навигация</h2>
+                <ul>
+                    <li><a href="#basket">В корзину</a></li>
+                    <li><a href="#down">К началу</a></li>
+                </ul>
+            </nav>   
+        </div>
+<!--shop-->
+        <div class="parent_text">
+            <form action="https://www.bing.com/search?" id="UserEnter" name="UserEnter" target="_blank">
+                <input name="q" type="hidden" value="search">
+                <ul id="node_for_insert"></ul>
+                <input class="button_shop" id="basket" type="Submit" value="В корзину">
+            </form>
+        </div>
+<!--up_down-->
+        <div class="up_down">
+            <a id="down" href="shop.html#up"><img class="up_down_img" src="./img/up.png" alt="Вверх"></a>
+        </div>
+<!--footer-->
+        <footer>
+            <div>
+                <ul>
+                    <li><b>Номер телефона:</b><a href="tel:+75555555555">+7 (555) 555-55-55</a></li>
+                    <li><b>Email:</b><a href="mailto:hello@cheesecake.ru">hello@cheesecake.ru</a></li>
+                    <li><b>Telegram:</b><a href="https://t.me/cheesecake_shop" target="_blank">@cheesecake_shop</a></li>
+                    <li><b>Адрес:</b>г. Пермь, Бульвар Гагарина, д.41</li>
+                    <li><b>Часы работы:</b>ежедневно с 10:00 до 21:00</li>
+                </ul>
+                <ul>
+                    <li><b>ИП</b> Корякина Дарья Денисовна</li>
+                    <li><b>ИНН:</b> 770123456789</li>
+                    <li><b>ОГРНИП:</b> 324770012345678</li>
+                </ul>
+            </div>
+            <div>
+                <nav class="footer_menu">
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="order.html#promo">Спецпредложение</a></li>
+                        <li><a href="catalogue.html">Каталог</a></li>
+                        <li><a href="order.html">Заказать</a></li>
+                        <li><a href="https://ru.wikipedia.org/wiki/Чизкейк?ysclid=muirk3n9ou304835204" target="_blank">Википедия</a></li>
+                        <li><a href="shop.html" class="active">Магазин</a></li>
+                        <li><a href="programme.html">Программа</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer_right">
+                <img class="footer_logo" src="./img/logo_no_bg.png" alt="Чизкейковая">
+                <figcaption>© 2026 "Чизкейковая". Все права защищены.</figcaption>
+            </div>
+        </footer> 
+    </div>
+</body>
+<script src="./js/shop.js"></script>
+</html>
+
+        
