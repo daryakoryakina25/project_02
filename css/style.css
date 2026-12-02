@@ -117,7 +117,7 @@ footer ul {
     flex-wrap: wrap;
     flex-direction: row;
     max-width: 40rem;
-    align-items: center;
+    align-content: center;
 }
 .parent_text h2, h3 {
     padding: 0.1rem 0.7rem;
